@@ -44,7 +44,11 @@ sweep2.txt output:
 ### **NMAP**
 * refer to https://nmap.org/book/man-host-discovery.htmlLinks to an external site.
 
-**Deliverable 4.**  Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up.  Execute nmap with this exercise.  Capture traffic on eth0 using Wireshark.  Provide a screenshot of your wireshark output.  
+**Deliverable 4.**  Use nmap's -sn switch to scan 10.0.5.21, it should report that it is up.  Execute nmap with this exercise.  Capture traffic on eth0 using Wireshark.  Provide a screenshot of your Wireshark output.  
+
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/1dc237a3-fb92-4ecf-8dfd-f82d677e756e)
+
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/eba741ab-eff8-4492-9fa9-a330caf1e7b8)
 
 **Deliverable 5.** Closely examine What destination ports and protocols were used in the use case?  What observations do you have when comparing this to the ping and fping tests?
 
@@ -53,11 +57,16 @@ Nmap sometimes behaves differently when running as a non-privileged user.  Be ve
 **Deliverable 6.**  Write a bash one-liner or script that conducts an Nmap -sn scan of 10.0.5.2-50 and outputs the list of ip addresses to sweep3.txt 
  for ping and fping.  Take a screenshot that shows the execution and output.
 
+I was having issues on this deliverable so to help troubleshoot I added this line so I could see if it was an issue with my bash script or saving to the file:
 
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/a738300e-8dfd-49be-9ed6-b863e38a2c38)
 
- 
+I eventually got it to this point:
 
-**Deliverable 7.**  Tech Journal - Technical
-Document all of this work in a host-discovery section of your tech journal.  Make sure that the commands are appropriately formatted as bash and that any source code is included and referenced in the journal.  Here's an example of that in markdown.  Provide link(s) to this content.
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/c667201c-340b-4fc6-b340-462e11916dfa)
 
-**Deliverable 8.** Tech Journal - Reflections include trials, tribulations, and commentary that will be useful to your future self.
+Final Bash Script:
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/c1c09f38-b9ec-4976-9bf6-6fe29dafede1)
+
+output:
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/b4ac2427-d46b-4c54-8870-fc6995bfd7cc)
