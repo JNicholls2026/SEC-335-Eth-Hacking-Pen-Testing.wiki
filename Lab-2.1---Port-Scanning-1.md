@@ -24,14 +24,17 @@ Let's extend the example above by
 
 Creating a list of targets (you can use sweep.txt should you wish) shown in 1.
 Create a short  list of popular TCP ports (exhaustive scans do take time)
-Recreate the script shown in 3.  Collaborate with your teammates and add enhancements such as error checking, parameter and option checking and output enhancement (in its current state it provides CSV output).  Make sure to give credits in your code with a few comments.
-image.png
+Collaborate with your teammates and add enhancements such as error checking, parameter and option checking, and output enhancement (in its current state it provides CSV output).  Make sure to give credits in your code with a few comments.
 
 **Deliverable 2.  Execute your script (demo your enhancements as well), and provide a source code listing (also upload this to your technical journal).  Capture a screenshot of your program run similar to the one below. (Note, the ports may be different at the time of this lab).**
 
-image.png
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/1fb9d954-48f3-4d7b-ba59-75ffa9601e2f)
 
-Deliverable 3.  So, you notice we target the file /dev/tcp/thehostip/thetcpport. Can you find this file in Kali? Break out our friend Google and see if you can find out what is going on. Briefly explain what you discover.
+![image](https://github.com/JNicholls2026/SEC-335-Eth-Hacking-Pen-Testing/assets/114191684/39b9fca7-023e-4636-ba2e-fd44fe7f6ac3)
+
+My enhancement was error checking, it checks to see if you gave 2 arguments.
+
+**Deliverable 3.  So, you notice we target the file /dev/tcp/thehostip/thetcpport. Can you find this file in Kali? Break out our friend Google and see if you can find out what is going on. Briefly explain what you discover.**
 
  
 
