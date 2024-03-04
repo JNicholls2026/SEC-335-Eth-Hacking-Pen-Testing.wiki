@@ -5,3 +5,9 @@
 ### [[Module 3 - DNS]]
 
 ### [[Module 4 - Manuel Vulnerability Detection]]
+
+### [[Module 5 - Password Guessing]]
+
+### [[Module 6 - Password Cracking]]
+
+### [[Module 7 - Exploiting Pippin: File Upload Vulnerabilities, WebShells, and Database]]
