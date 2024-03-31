@@ -11,3 +11,7 @@
 ### [[Module 6 - Password Cracking]]
 
 ### [[Module 7 - Exploiting Pippin: File Upload Vulnerabilities, WebShells, and Database]]
+
+### [[Module 8 - Reverse Shells]]
+
+### [[Module 9 - SQLi and Exploiting Gloin]]
