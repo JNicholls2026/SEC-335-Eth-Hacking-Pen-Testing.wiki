@@ -17,3 +17,5 @@
 ### [[Module 8 - Reverse Shells]]
 
 ### [[Module 9 - SQLi and Exploiting Gloin]]
+
+### [[Module 10 - Permission Errors and Exploiting Nancurinir]]
