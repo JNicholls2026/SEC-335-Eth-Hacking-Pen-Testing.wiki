@@ -10,6 +10,8 @@ suid + sgid - 6000
 
 find / -perm -<insert number here> 2>/dev/null
 
+```
+```
 world writable:
 
 Use grep to filter out undesired results
